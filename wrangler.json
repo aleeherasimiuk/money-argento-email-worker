@@ -1,0 +1,7 @@
+{
+  "name": "resend-to-n8n",
+  "main": "src/index.js",
+  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_date": "2026-02-07"
+}
+
